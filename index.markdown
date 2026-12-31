@@ -42,7 +42,7 @@ layout: home
        style="border:2px solid black; margin-bottom:0.1px;">
 
   <div class="icon-container">
-    <a href="https://www.dropbox.com/scl/fi/i0g8oah9l7sury15gsg90/baehr_cv.pdf?rlkey=s3zq5x9twmkaomxws45d1jhqf&st=sa2xw77h&dl=0" target="_blank" aria-label="CV" title="CV">
+    <a href="/files/baehr_cv.pdf" target="_blank" aria-label="CV" title="CV">
         <i class="ai ai-cv" style="font-size:2.75em;"></i>
     </a>
     <a href="https://scholar.google.com/citations?user=LrncMjEAAAAJ&hl=en&oi=ao" target="_blank" aria-label="Google Scholar" title="Google Scholar">
@@ -167,7 +167,12 @@ details summary {
 
 - Quantitative Analysis IV (Graduate), Spring 2025
 - American Foreign Policy, Fall 2024
-- International Organization, Spring 2024
+- International Organizations, Spring 2024
 - Text-as-Data (Graduate), Fall 2023
+
+**Instructor**, William & Mary
+
+- Advanced R Programming, Spring 2020
+- Introduction to R & Statistical Programming (Co-Instructor), Spring and Fall 2019
 
 &nbsp;
