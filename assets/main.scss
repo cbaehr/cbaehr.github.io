@@ -53,3 +53,7 @@ body {
   text-decoration: none; /* removes the underline from the links */
 }
 
+/* The site has a single page, so hide the empty phone menu button */
+.site-nav {
+  display: none;
+}
