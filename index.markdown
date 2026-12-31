@@ -131,16 +131,6 @@ details summary {
 </div>
 
 
-<h2 style="margin-top:20px;"><b>Works in Progress</b></h2>
-
-<strong>Crude Realignment: Energy Dependence and Foreign Policy Divergence after the Shale Revolution</strong>\*. <br>
-
-<strong>Access to Sovereign Credit Markets and Trade Policy</strong>, with Layna Mosley. <br>
-
-<strong>Resource Curse in Reverse? Local Political Effects of Transitions from Fossil Fuels</strong>, with Alex Gazmararian, Luke Sanford, and Tyler Simko. <br>
-
-<strong>Soft Power for Sale: Corporate Advertising and Public Support for Special Interests</strong>, with Fiona Bare, Alex Gazmararian, and Vincent Heddesheimer. <br>
-
 <h2 style="margin-top:20px;"><b>Software</b></h2>
 
 ***stylest2: An R package for estimating speaker distinctiveness***, with Arthur Spirling and Leslie Huang. <br>
